@@ -1,0 +1,6 @@
+Enter your first name: Layipaun
+Enter your middle name: na
+Enter your last name: Wang
+
+My name is: Layipaun na Wang
+My initials are: LnW

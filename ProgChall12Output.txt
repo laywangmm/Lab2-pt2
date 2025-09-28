@@ -1,0 +1,5 @@
+Enter a city: Tokyo
+The city entered has: 5 chars
+In upper case: TOKYO
+In lower case: tokyo
+First character: T
